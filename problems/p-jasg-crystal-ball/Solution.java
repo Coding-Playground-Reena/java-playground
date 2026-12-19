@@ -3,6 +3,9 @@ import java.util.Scanner;
 public class Solution {
     public static void main(String[] args) {
         Scanner scn = new Scanner(System.in);
-        // TODO: 在這裡開始寫你的程式
+        String name = scn.nextLine();
+        String age = scn.nextLine();
+        String hobby = scn.nextLine();
+        System.out.println("In a distant future, the adventurer named " + name + ", at the age of " + age + ", will change the fate of the world through their love for " + hobby + ".");
     }
 }
