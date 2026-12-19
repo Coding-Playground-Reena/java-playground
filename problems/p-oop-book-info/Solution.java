@@ -3,12 +3,13 @@ class Book {
     String author;
     int year;
 
-    // TODO: 建構元，初始化三個欄位
     Book(String title, String author, int year) {
+        this.title = title;
+        this.author = author;
+        this.year = year;
     }
 
-    // TODO: 回傳 "書名 by 作者 (年份)"
     String info() {
-        return "";
+        return title + " by " + author + " (" + year + ")";
     }
 }

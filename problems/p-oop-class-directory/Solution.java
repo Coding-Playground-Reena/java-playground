@@ -1,33 +1,47 @@
+import java.util.ArrayList;
+import java.util.Comparator;
+
 class Student {
     String id;
     String name;
     String phone;
 
     Student(String id, String name, String phone) {
-        // TODO
+        this.id = id;
+        this.name = name;
+        this.phone = phone;
     }
 }
 
 class ClassDirectory {
-    // TODO: 欄位（用 ArrayList，記得 import java.util.ArrayList）
+    private String className;
+    private ArrayList<Student> students = new ArrayList<>();
 
     ClassDirectory(String className) {
-        // TODO
+        this.className = className;
     }
 
     void addStudent(String id, String name, String phone) {
-        // TODO
+        if (findById(id) == null) students.add(new Student(id, name, phone));
     }
 
     Student findById(String id) {
+        for (Student s : students) if (s.id.equals(id)) return s;
         return null;
     }
 
     int count() {
-        return 0;
+        return students.size();
     }
 
     String listAll() {
-        return "";
+        ArrayList<Student> sorted = new ArrayList<>(students);
+        sorted.sort(Comparator.comparing(s -> s.name));
+        StringBuilder sb = new StringBuilder();
+        for (Student s : sorted) {
+            if (sb.length() > 0) sb.append("\n");
+            sb.append(s.id).append(' ').append(s.name).append(' ').append(s.phone);
+        }
+        return sb.toString();
     }
 }

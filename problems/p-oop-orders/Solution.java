@@ -1,52 +1,56 @@
 class Order {
-    // TODO: private 欄位
+    private String orderId;
+    private double amount;
 
     Order(String orderId, double amount) {
-        // TODO
+        this.orderId = orderId;
+        this.amount = amount;
     }
 
     double getAmount() {
-        return 0;
+        return amount;
     }
 
     String getOrderId() {
-        return "";
+        return orderId;
     }
 
     void process() {
-        // TODO
+        System.out.println("Processing generic order: " + orderId + ", amount: $" + amount);
     }
 
     protected void printReceipt() {
-        // TODO
+        System.out.println("Order " + orderId + " completed. Total: $" + amount);
     }
 }
 
 class RestaurantOrder extends Order {
-    // TODO
+    private String restaurantName;
 
     RestaurantOrder(String orderId, double amount, String restaurantName) {
         super(orderId, amount);
-        // TODO
+        this.restaurantName = restaurantName;
     }
 
     @Override
     void process() {
-        // TODO
+        System.out.println("Processing restaurant order: " + restaurantName + ", amount: $" + getAmount());
+        printReceipt();
     }
 }
 
 class GroceryOrder extends Order {
-    // TODO
+    private String storeName;
 
     GroceryOrder(String orderId, double amount, String storeName) {
         super(orderId, amount);
-        // TODO
+        this.storeName = storeName;
     }
 
     @Override
     void process() {
-        // TODO
+        System.out.println("Processing grocery order at " + storeName + ", amount: $" + getAmount());
+        printReceipt();
     }
 }
 
@@ -54,10 +58,10 @@ class DiscountHelper {
     private DiscountHelper() {}
 
     static double applyDiscount(double amount, double percent) {
-        return 0;
+        return amount * (1 - percent / 100);
     }
 
     static double applyDiscount(double amount, int discountAmount) {
-        return 0;
+        return Math.max(0, amount - discountAmount);
     }
 }
