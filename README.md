@@ -11,7 +11,7 @@
 
 ## 做一題
 
-每一題是 `problems/<題目>/` 資料夾：
+每一題是 `problems/basic/<題目>/`（Java 程式設計）或 `problems/oop/<題目>/`（Java 物件導向）資料夾：
 
 | 檔案 | 說明 |
 |---|---|
@@ -24,7 +24,7 @@
 需要 JDK 17 以上與 Python 3：
 
 ```bash
-python -m judge.status problems/<題目>      # 只跑這一題；不給參數就跑你改過的所有題目
+python -m judge.status <題目id>      # 只跑這一題；不給參數就跑你改過的所有題目
 ```
 
 （這個指令也會在你每次 push 之後，在你 fork 的 Actions 裡自動跑。）

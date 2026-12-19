@@ -2,7 +2,7 @@
 
     python scripts/fetch_solutions.py --repo <fork 的 owner/name> --sha <head sha> --changed changed.txt --out pr
 
-只取符合 `problems/<id>/Solution.java` 的路徑；取回的內容只是資料，之後只會被 judge 放進沙箱執行。
+只取符合 `problems/<basic|oop>/<id>/Solution.java` 的路徑；取回的內容只是資料，之後只會被 judge 放進沙箱執行。
 不是一般檔案（symlink、子模組、目錄）或超過 100 KB 的不取，judge 會把缺少的檔案判成 invalid。
 """
 from __future__ import annotations

@@ -9,6 +9,7 @@ from judge.core import problem_dirs, read_problem, run_tests
 
 ROOT = Path(__file__).resolve().parents[1]
 DIRS = problem_dirs(ROOT)
+assert all(p.parent.name in ("basic", "oop") for p in DIRS)
 
 
 def test_there_are_problems():
