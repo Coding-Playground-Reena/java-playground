@@ -60,9 +60,33 @@
     "track": "programming-java"
   },
   {
+    "id": "java-collections",
+    "title": "Map 與集合操作",
+    "order": 106,
+    "track": "programming-java"
+  },
+  {
+    "id": "java-methods",
+    "title": "方法",
+    "order": 107,
+    "track": "programming-java"
+  },
+  {
+    "id": "java-exceptions",
+    "title": "例外處理",
+    "order": 108,
+    "track": "programming-java"
+  },
+  {
+    "id": "java-files",
+    "title": "檔案讀寫",
+    "order": 109,
+    "track": "programming-java"
+  },
+  {
     "id": "java-assignments",
     "title": "綜合作業",
-    "order": 106,
+    "order": 110,
     "track": "programming-java"
   }
 ]

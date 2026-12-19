@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-player-scores",
+  "title": "玩家分數管理",
+  "topic": "LinkedHashMap、選單",
+  "chapter": "java-collections",
+  "order": 1604,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 68"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}

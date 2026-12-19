@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-say-hello",
+  "title": "打招呼方法",
+  "topic": "方法、參數",
+  "chapter": "java-methods",
+  "order": 1701,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 73"
+  },
+  "starter_sha256": "d4dc4a320e558441f334c8e33ea0a1428e18fa9ed196a6d8db3fa07fb867d2ca"
+}

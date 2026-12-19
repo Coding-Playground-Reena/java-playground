@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-add-task",
+  "title": "待辦清單：新增任務",
+  "topic": "方法、參考傳遞",
+  "chapter": "java-methods",
+  "order": 1703,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 75"
+  },
+  "starter_sha256": "6f89d15a72ea508806626891f3dd4bdc713f3f18bda61ede9e99d315200c5b5d"
+}

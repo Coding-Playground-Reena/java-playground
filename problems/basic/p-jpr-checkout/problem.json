@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-checkout",
+  "title": "書店結帳（逐步精煉）",
+  "topic": "方法拆解",
+  "chapter": "java-methods",
+  "order": 1706,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 79"
+  },
+  "starter_sha256": "77628c8eabd82b868a74a04a67384de3915df18728cdc384442e6287d17a6b46"
+}

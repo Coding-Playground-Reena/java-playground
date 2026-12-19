@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-calculate-total",
+  "title": "購物車結帳（折扣）",
+  "topic": "方法、ArrayList、條件",
+  "chapter": "java-methods",
+  "order": 1705,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 78"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}
