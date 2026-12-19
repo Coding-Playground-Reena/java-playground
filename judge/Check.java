@@ -49,5 +49,27 @@ public final class Check {
         finally { System.setOut(old); }
         return buf.toString(java.nio.charset.StandardCharsets.UTF_8);
     }
+    /** 把 stdin 當成鍵盤輸入餵給 body（例如呼叫學生的 main），回傳這段期間印到 System.out 的內容。 */
+    public static String io(String stdin, Body body) {
+        java.io.InputStream old = System.in;
+        System.setIn(new java.io.ByteArrayInputStream(stdin.getBytes(java.nio.charset.StandardCharsets.UTF_8)));
+        try { return out(body); } finally { System.setIn(old); }
+    }
+    /** 只比對輸出的最後幾行（行數＝預期輸出的行數），前面想印提示文字都可以。 */
+    public static void tail(String expected, String actual) {
+        String[] e = norm(expected).split("\n", -1), a = norm(actual).split("\n", -1);
+        if (a.length < e.length) throw new Fail("輸出不對", norm(expected), norm(actual));
+        StringBuilder sb = new StringBuilder();
+        for (int i = a.length - e.length; i < a.length; i++) sb.append(a[i]).append('\n');
+        if (!norm(expected).equals(norm(sb.toString()))) throw new Fail("輸出不對", norm(expected), norm(actual));
+    }
+    /** 先把輸出裡的提示文字（noise）拿掉、丟掉空行，再逐行比對。 */
+    public static void ordered(String expected, String actual, String... noise) {
+        String t = actual;
+        for (String n : noise) t = t.replace(n, "");
+        StringBuilder sb = new StringBuilder();
+        for (String l : t.replace("\r\n", "\n").split("\n")) if (!l.isBlank()) sb.append(l.strip()).append('\n');
+        if (!norm(expected).equals(norm(sb.toString()))) throw new Fail("輸出不對", norm(expected), norm(actual));
+    }
     public static <T> T get(Supplier<T> s) { return s.get(); }
 }

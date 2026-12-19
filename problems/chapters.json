@@ -28,5 +28,11 @@
     "id": "polymorphism",
     "title": "抽象類別與多型",
     "order": 6
+  },
+  {
+    "id": "java-assignments",
+    "title": "綜合作業",
+    "order": 101,
+    "track": "programming-java"
   }
 ]

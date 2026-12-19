@@ -21,8 +21,11 @@ def test_files_and_metadata(pdir):
     assert meta["id"] == pdir.name and meta["title"] and meta["chapter"]
     for f in ["README.md", "Solution.java", "tests/PublicTests.java"]:
         assert (pdir / f).is_file(), f
-    chapters = {c["id"] for c in json.loads((ROOT / "problems" / "chapters.json").read_text(encoding="utf-8"))}
+    chapters = {c["id"]: c for c in json.loads((ROOT / "problems" / "chapters.json").read_text(encoding="utf-8"))}
     assert meta["chapter"] in chapters
+    if chapters[meta["chapter"]].get("track") == "programming-java":      # 程式設計題：public class Solution＋main，測試用 Solution.main 餵輸入
+        assert "public class Solution" in (pdir / "Solution.java").read_text(encoding="utf-8")
+        return
     assert "public " not in (pdir / "Solution.java").read_text(encoding="utf-8").split("class", 1)[0].replace("public static", ""), "起始檔不能有 public 類別"
 
 
