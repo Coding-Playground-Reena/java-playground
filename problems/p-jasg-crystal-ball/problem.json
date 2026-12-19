@@ -1,0 +1,12 @@
+{
+  "id": "p-jasg-crystal-ball",
+  "title": "魔法水晶球",
+  "topic": "輸入輸出、變數",
+  "chapter": "java-assignments",
+  "order": 1101,
+  "source": {
+    "course": "java-programming",
+    "practice": "Assignment 01"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}

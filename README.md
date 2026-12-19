@@ -16,7 +16,7 @@
 | 檔案 | 說明 |
 |---|---|
 | `README.md` | 題目說明、類別與方法的規格 |
-| `Solution.java` | **你要編輯的檔案**。起始檔已經放好空殼讓它能編譯，把 `TODO` 補完。**不要**在類別前面加 `public` |
+| `Solution.java` | **你要編輯的檔案**。起始檔已經放好空殼讓它能編譯，把 `TODO` 補完。**不要**在類別前面加 `public`（`p-asg-*` 這類程式設計題例外：它們要寫 `public class Solution` 加 `main`，用鍵盤輸入測） |
 | `tests/PublicTests.java` | 公開測試，可以直接看、直接跑 |
 
 ### 在本機跑公開測試

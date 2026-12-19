@@ -1,0 +1,12 @@
+{
+  "id": "p-jasg-invoice-array",
+  "title": "發票兌獎計算機（先存進陣列）",
+  "topic": "字串、陣列、迴圈",
+  "chapter": "java-assignments",
+  "order": 1108,
+  "source": {
+    "course": "java-programming",
+    "practice": "Assignment 06（follow-up）"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}
