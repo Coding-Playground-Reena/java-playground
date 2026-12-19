@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-string-slicing",
+  "title": "字串取字與切片",
+  "topic": "charAt、substring、字串反轉",
+  "chapter": "java-strings",
+  "order": 1401,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 37"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-sum-of-squares",
+  "title": "a 到 b 的平方和",
+  "topic": "for 迴圈",
+  "chapter": "java-loops",
+  "order": 1304,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 22"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}

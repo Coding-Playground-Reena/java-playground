@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-ticket-price",
+  "title": "遊樂園票價",
+  "topic": "條件判斷、布林值",
+  "chapter": "java-cond",
+  "order": 1210,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 18"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}

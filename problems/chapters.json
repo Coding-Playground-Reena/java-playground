@@ -30,9 +30,33 @@
     "order": 6
   },
   {
+    "id": "java-vars",
+    "title": "變數、輸入與運算",
+    "order": 101,
+    "track": "programming-java"
+  },
+  {
+    "id": "java-cond",
+    "title": "條件判斷",
+    "order": 102,
+    "track": "programming-java"
+  },
+  {
+    "id": "java-loops",
+    "title": "迴圈",
+    "order": 103,
+    "track": "programming-java"
+  },
+  {
+    "id": "java-strings",
+    "title": "字串",
+    "order": 104,
+    "track": "programming-java"
+  },
+  {
     "id": "java-assignments",
     "title": "綜合作業",
-    "order": 101,
+    "order": 105,
     "track": "programming-java"
   }
 ]

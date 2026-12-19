@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-increasing",
+  "title": "a < b < c 是否成立",
+  "topic": "邏輯運算子",
+  "chapter": "java-vars",
+  "order": 1106,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 8"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}

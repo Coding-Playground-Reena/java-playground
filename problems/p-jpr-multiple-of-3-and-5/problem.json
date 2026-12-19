@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-multiple-of-3-and-5",
+  "title": "找第一個 3 和 5 的公倍數",
+  "topic": "while",
+  "chapter": "java-loops",
+  "order": 1309,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 28"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}

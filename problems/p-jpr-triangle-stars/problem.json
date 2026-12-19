@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-triangle-stars",
+  "title": "星星三角形",
+  "topic": "巢狀迴圈",
+  "chapter": "java-loops",
+  "order": 1302,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 20"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}

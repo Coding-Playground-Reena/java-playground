@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-odd-even",
+  "title": "奇數還是偶數",
+  "topic": "運算、布林值",
+  "chapter": "java-vars",
+  "order": 1104,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 6"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}
