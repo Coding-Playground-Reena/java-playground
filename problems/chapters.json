@@ -54,9 +54,15 @@
     "track": "programming-java"
   },
   {
+    "id": "java-arrays",
+    "title": "陣列與 ArrayList",
+    "order": 105,
+    "track": "programming-java"
+  },
+  {
     "id": "java-assignments",
     "title": "綜合作業",
-    "order": 105,
+    "order": 106,
     "track": "programming-java"
   }
 ]

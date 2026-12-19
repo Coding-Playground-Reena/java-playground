@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-class-averages",
+  "title": "班級平均與全校最高低分",
+  "topic": "不規則二維陣列",
+  "chapter": "java-arrays",
+  "order": 1511,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 50-2"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}
