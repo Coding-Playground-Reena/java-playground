@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-unique-list",
+  "title": "去除重複並保留順序",
+  "topic": "方法、List",
+  "chapter": "java-collections",
+  "order": 1606,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 71"
+  },
+  "starter_sha256": "5e4c259bfadb3e0958963341eb48164f20e4539030069b4c0a5ca004fefe2eac"
+}

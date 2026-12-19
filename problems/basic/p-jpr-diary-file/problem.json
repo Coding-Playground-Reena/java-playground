@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-diary-file",
+  "title": "日記系統",
+  "topic": "檔案寫入、追加、插入",
+  "chapter": "java-files",
+  "order": 1902,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 85"
+  },
+  "starter_sha256": "10056ed72db4a95f7cd9f5d1153e969315910cf78298a2aa760da90cab50aa7d"
+}

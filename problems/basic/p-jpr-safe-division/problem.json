@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-safe-division",
+  "title": "簡易計算機（錯誤處理）",
+  "topic": "try-catch",
+  "chapter": "java-exceptions",
+  "order": 1801,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 80"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}

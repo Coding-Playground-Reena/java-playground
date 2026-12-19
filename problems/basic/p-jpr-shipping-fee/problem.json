@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-shipping-fee",
+  "title": "物流運費估算",
+  "topic": "Math.sqrt、Math.max、運算",
+  "chapter": "java-vars",
+  "order": 1107,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 63"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}

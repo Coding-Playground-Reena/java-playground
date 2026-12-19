@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-check-age",
+  "title": "會員年齡驗證（throws）",
+  "topic": "throw、throws、例外傳遞",
+  "chapter": "java-exceptions",
+  "order": 1803,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 82"
+  },
+  "starter_sha256": "c4aba9dc8da7435bad4f5468e108095e872b8e347fb630f5c34347e1080aab74"
+}

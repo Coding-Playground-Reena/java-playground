@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-star-method",
+  "title": "印出一排星星",
+  "topic": "方法、迴圈",
+  "chapter": "java-methods",
+  "order": 1702,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 74"
+  },
+  "starter_sha256": "e3a993091d4b641c43ebc8a1cf94abad1f9136a2847a8af57a4ff09d8952f65f"
+}
