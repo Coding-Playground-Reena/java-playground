@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-triangle-digits",
+  "title": "數字三角形（遞增）",
+  "topic": "while 迴圈",
+  "chapter": "java-loops",
+  "order": 1301,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 19"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}

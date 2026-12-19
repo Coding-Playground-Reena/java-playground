@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-equal-ints",
+  "title": "兩個整數是否相等",
+  "topic": "字串轉整數、比較",
+  "chapter": "java-vars",
+  "order": 1105,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 7"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}

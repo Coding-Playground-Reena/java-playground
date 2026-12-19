@@ -1,0 +1,32 @@
+# 密碼輸入（三次機會）
+
+> 對應課程：Java 程式設計 · Practice 29　｜　`p-jpr-password-3-tries`
+
+模擬密碼輸入系統，預設密碼是 `1234`，使用者最多有三次機會：
+
+- 輸入錯誤就再顯示提示讓使用者再輸入一次
+- 三次都錯，輸出 `Password entered more than three times!` 並結束
+- 輸入正確，輸出 `Password Correct. Welcome to the system!` 並結束
+
+**提示文字**：輸入前要先印出題目範例裡的提示文字（例如 `Please input the password: `），評分時提示文字會被忽略，只比對其餘輸出。
+
+
+## 範例
+
+輸入（每行一筆）：
+
+```
+1111
+2222
+0000
+```
+
+輸出：
+
+```
+Password entered more than three times!
+```
+
+公開測資過了不代表完成——送出 PR 後還會用**隱藏測資**再驗一次，想想有沒有沒考慮到的輸入。
+
+> 只要編輯 `Solution.java`；類別要叫 `public class Solution`，程式從 `main` 開始。評分會把測資當成鍵盤輸入餵進去，再比對你印出的內容。

@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-positive-ternary",
+  "title": "正整數判斷（條件運算子）",
+  "topic": "條件運算子",
+  "chapter": "java-cond",
+  "order": 1209,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 17"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}

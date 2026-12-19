@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-password-5-tries",
+  "title": "密碼輸入（五次，遞增等待）",
+  "topic": "for、break",
+  "chapter": "java-loops",
+  "order": 1315,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 33"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}
