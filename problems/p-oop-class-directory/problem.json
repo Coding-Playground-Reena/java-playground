@@ -1,0 +1,12 @@
+{
+  "id": "p-oop-class-directory",
+  "title": "班級通訊錄",
+  "topic": "物件集合、搜尋",
+  "chapter": "collaboration",
+  "order": 402,
+  "source": {
+    "course": "java-oop",
+    "practice": "Practice 117"
+  },
+  "starter_sha256": "19d5c49d814cb3b79ce9504917f9f19edcbebad15de7f7206de3b83a2fe8124b"
+}

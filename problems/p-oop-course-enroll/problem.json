@@ -1,0 +1,12 @@
+{
+  "id": "p-oop-course-enroll",
+  "title": "大學課程管理",
+  "topic": "內部類別、封裝",
+  "chapter": "collaboration",
+  "order": 401,
+  "source": {
+    "course": "java-oop",
+    "practice": "Assignment 04"
+  },
+  "starter_sha256": "00a02c6dfe9059a2a804b0e6579ab0c6ec42cb3627e4918fdc4da3a918f7d951"
+}

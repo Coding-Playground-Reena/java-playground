@@ -1,0 +1,12 @@
+{
+  "id": "p-oop-maple-team",
+  "title": "組隊拳擊機排行",
+  "topic": "繼承、多型、排序",
+  "chapter": "polymorphism",
+  "order": 602,
+  "source": {
+    "course": "java-oop",
+    "practice": "Assignment 06"
+  },
+  "starter_sha256": "f6580ee9e63215586c3984a881c8a813ccb9f5013b7ba1346a217eea0b13151f"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "p-oop-book-info",
+  "title": "書籍資訊",
+  "topic": "類別、建構元",
+  "chapter": "classes",
+  "order": 101,
+  "source": {
+    "course": "java-oop",
+    "practice": "Practice 104"
+  },
+  "starter_sha256": "81fa59e474f7613f1aa6147b1407b69d705cb2ae1e070429391e3ad178485a97"
+}

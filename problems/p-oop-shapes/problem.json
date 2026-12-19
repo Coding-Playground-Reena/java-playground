@@ -1,0 +1,12 @@
+{
+  "id": "p-oop-shapes",
+  "title": "圖形面積（抽象類別）",
+  "topic": "抽象類別、多型",
+  "chapter": "polymorphism",
+  "order": 601,
+  "source": {
+    "course": "java-oop",
+    "practice": "Assignment 06 概念"
+  },
+  "starter_sha256": "a931a1a7a3b6713a3168aa3adbba630d7b7d7696a699ef43a3087f945d9411f2"
+}

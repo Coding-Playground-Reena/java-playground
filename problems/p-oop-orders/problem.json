@@ -1,0 +1,12 @@
+{
+  "id": "p-oop-orders",
+  "title": "線上外送訂餐",
+  "topic": "繼承、super、覆寫、多載",
+  "chapter": "inheritance",
+  "order": 501,
+  "source": {
+    "course": "java-oop",
+    "practice": "Assignment 05"
+  },
+  "starter_sha256": "f4fe03a74a90075058539588979729dd350990f3aa16e0e6d5f6a7586fef0799"
+}

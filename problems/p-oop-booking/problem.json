@@ -1,0 +1,12 @@
+{
+  "id": "p-oop-booking",
+  "title": "旅館訂房與折扣",
+  "topic": "封裝、多個建構元、多載",
+  "chapter": "encapsulation",
+  "order": 201,
+  "source": {
+    "course": "java-oop",
+    "practice": "Assignment 02"
+  },
+  "starter_sha256": "d88cf12e789162402632a4d4d8fd9978d5a1a86901caeb1169d3890afaadec77"
+}

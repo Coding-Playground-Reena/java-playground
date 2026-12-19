@@ -1,0 +1,12 @@
+{
+  "id": "p-oop-cart-order",
+  "title": "線上書店購物車",
+  "topic": "類別、建構元、物件合作",
+  "chapter": "classes",
+  "order": 102,
+  "source": {
+    "course": "java-oop",
+    "practice": "Assignment 01"
+  },
+  "starter_sha256": "a64ef7ba006d1fa1ff9a7e900f4bcaeaf508c928e2c0b4084532e89851b053d6"
+}

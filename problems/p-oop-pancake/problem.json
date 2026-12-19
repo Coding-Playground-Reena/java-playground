@@ -1,0 +1,12 @@
+{
+  "id": "p-oop-pancake",
+  "title": "鐵皮屋鬆餅",
+  "topic": "抽象類別、多型、排序規則",
+  "chapter": "polymorphism",
+  "order": 603,
+  "source": {
+    "course": "java-oop",
+    "practice": "Assignment 07"
+  },
+  "starter_sha256": "37e920353d0b2bb99ba7127470b757dc2fc02798cca96eea7077cfbd033fcd26"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "p-oop-password-checker",
+  "title": "密碼檢查工具",
+  "topic": "static 方法",
+  "chapter": "static",
+  "order": 302,
+  "source": {
+    "course": "java-oop",
+    "practice": "Practice 141"
+  },
+  "starter_sha256": "490f82472efe0aedae21550569c794abf6c72436d09de37f66ba35f80a42ba26"
+}

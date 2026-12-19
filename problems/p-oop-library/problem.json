@@ -1,0 +1,12 @@
+{
+  "id": "p-oop-library",
+  "title": "圖書館系統",
+  "topic": "static、多載、物件合作",
+  "chapter": "static",
+  "order": 301,
+  "source": {
+    "course": "java-oop",
+    "practice": "Assignment 03"
+  },
+  "starter_sha256": "0c1f15d11748d8ad4db92832276bec22580d9a625ed1191ca04cba4731952227"
+}

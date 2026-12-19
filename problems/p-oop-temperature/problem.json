@@ -1,0 +1,12 @@
+{
+  "id": "p-oop-temperature",
+  "title": "溫度轉換器",
+  "topic": "類別、方法、狀態",
+  "chapter": "classes",
+  "order": 103,
+  "source": {
+    "course": "java-oop",
+    "practice": "Practice 103"
+  },
+  "starter_sha256": "818e8124a88081a17e5be62684e8fea3a61ae73f3ab26e37f01fbda720c04bd7"
+}
