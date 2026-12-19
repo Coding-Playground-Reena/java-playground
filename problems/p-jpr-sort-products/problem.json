@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-sort-products",
+  "title": "商品名稱排序",
+  "topic": "Collections.sort、比較器",
+  "chapter": "java-arrays",
+  "order": 1517,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 56"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-item-list",
+  "title": "商品清單清理",
+  "topic": "split、trim、陣列",
+  "chapter": "java-arrays",
+  "order": 1508,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 49"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}

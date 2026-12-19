@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-hotel-rooms",
+  "title": "旅館入住率（三維陣列）",
+  "topic": "三維陣列",
+  "chapter": "java-arrays",
+  "order": 1512,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 50-3"
+  },
+  "starter_sha256": "c182a689dc8daee6dce78d93d1994f3ea5f1dd64c8ae186da1cdea1b77e4fe90"
+}

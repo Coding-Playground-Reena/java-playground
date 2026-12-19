@@ -1,0 +1,12 @@
+{
+  "id": "p-jpr-lunch-orders",
+  "title": "午餐訂餐統計（null）",
+  "topic": "ArrayList<Boolean>、null",
+  "chapter": "java-arrays",
+  "order": 1518,
+  "source": {
+    "course": "java-programming",
+    "practice": "Practice 57"
+  },
+  "starter_sha256": "fb670fa27500dec0cfab4345fabc378f7fe76e93a5c1c3eb3bfce0428c7d00fd"
+}
