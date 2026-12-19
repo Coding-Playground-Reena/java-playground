@@ -98,8 +98,8 @@ def review(env, changed: list[str], solutions: Path, root: Path, *, llm=call_llm
         if not m or not f.is_file() or len(sections) >= MAX_PROBLEMS:
             continue
         pid = m.group(1)
-        meta = json.loads((root / "problems" / pid / "problem.json").read_text(encoding="utf-8"))
-        readme = (root / "problems" / pid / "README.md").read_text(encoding="utf-8")
+        meta = json.loads((root / "problems" / name.split("/")[1] / pid / "problem.json").read_text(encoding="utf-8"))
+        readme = (root / "problems" / name.split("/")[1] / pid / "README.md").read_text(encoding="utf-8")
         try:
             text = llm(build_messages(meta.get("title", pid), readme, f.read_text(encoding="utf-8", errors="replace")),
                        base=env.get("LLM_BASE_URL") or DEFAULT_BASE, key=key, model=env.get("LLM_MODEL") or "llama-3.3-70b-versatile")

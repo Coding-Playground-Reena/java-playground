@@ -3,7 +3,7 @@
     python -m judge.grade --upstream . --student ../pr --hidden ../hidden --changed changed.txt --out result.json
 
 信任模型與輸出格式與 python-playground 相同（Course-Site 的回報端點共用）：
-- 只有 `problems/<id>/Solution.java` 會被拿來評分，其餘路徑一律只記錄、不採用；評分用 upstream 的題目與測試。
+- 只有 `problems/<basic|oop>/<id>/Solution.java` 會被拿來評分，其餘路徑一律只記錄、不採用；評分用 upstream 的題目與測試。
 - 螢幕輸出（公開的 Actions 紀錄）絕不印隱藏測資的內容，只印題號、通過數與沒過的隱藏測試編號。
 """
 from __future__ import annotations
@@ -20,17 +20,17 @@ from .core import problem_dirs, read_problem, run_tests
 
 MAX_SOLUTION_BYTES = 100 * 1024
 MAX_REVEAL_CASES = 3
-ALLOWED = re.compile(r"^problems/(p-[a-z0-9]+(?:-[a-z0-9]+)*)/Solution\.java$")
+ALLOWED = re.compile(r"^problems/(?:basic|oop)/(p-[a-z0-9]+(?:-[a-z0-9]+)*)/Solution\.java$")
 
 
-def classify(changed: list[str], known_ids: set[str]) -> tuple[list[str], list[str]]:
+def classify(changed: list[str], known: dict[str, str]) -> tuple[list[str], list[str]]:
     ids, rejected = [], []
     for raw in changed:
         path = raw.strip().replace("\\", "/")
         if not path:
             continue
         m = ALLOWED.match(path)
-        if m and m.group(1) in known_ids:
+        if m and known.get(m.group(1)) == path.split("/")[1]:
             if m.group(1) not in ids:
                 ids.append(m.group(1))
         else:
@@ -38,9 +38,9 @@ def classify(changed: list[str], known_ids: set[str]) -> tuple[list[str], list[s
     return ids, rejected
 
 
-def read_student_solution(student_root: Path, pid: str) -> tuple[Path | None, str]:
+def read_student_solution(student_root: Path, folder: str, pid: str) -> tuple[Path | None, str]:
     root = student_root.resolve()
-    f = root / "problems" / pid / "Solution.java"
+    f = root / "problems" / folder / pid / "Solution.java"
     if f.is_symlink():
         return None, "Solution.java 不能是捷徑（symlink）"
     if not f.is_file():
@@ -59,8 +59,8 @@ def _empty(pid, title, status, note=""):
             "hidden": {"passed": 0, "total": 0}, "rules": {"passed": 0, "total": 0}, "fails": [], "reveal": []}
 
 
-def grade_problem(upstream: Path, pid: str, student_solution: Path, hidden_file: Path | None) -> dict:
-    pdir = upstream / "problems" / pid
+def grade_problem(upstream: Path, folder: str, pid: str, student_solution: Path, hidden_file: Path | None) -> dict:
+    pdir = upstream / "problems" / folder / pid
     meta = read_problem(pdir)
     tests = [("public", pdir / "tests" / "PublicTests.java")]
     if hidden_file and hidden_file.is_file():
@@ -86,15 +86,15 @@ def grade_problem(upstream: Path, pid: str, student_solution: Path, hidden_file:
 
 
 def run(upstream: Path, student: Path, hidden_dir: Path, changed: list[str]) -> dict:
-    known = {read_problem(p)["id"] for p in problem_dirs(upstream)}
+    known = {read_problem(p)["id"]: p.parent.name for p in problem_dirs(upstream)}      # 題目 id → 所在資料夾（basic｜oop）
     ids, rejected = classify(changed, known)
     problems = []
     for pid in ids:
-        sol, why = read_student_solution(student, pid)
+        sol, why = read_student_solution(student, known[pid], pid)
         if sol is None:
             problems.append(_empty(pid, pid, "invalid", why))
             continue
-        problems.append(grade_problem(upstream, pid, sol, hidden_dir / pid / "HiddenTests.java"))
+        problems.append(grade_problem(upstream, known[pid], pid, sol, hidden_dir / pid / "HiddenTests.java"))
     return {"schema": 1, "problems": problems, "rejected_paths": rejected[:20]}
 
 

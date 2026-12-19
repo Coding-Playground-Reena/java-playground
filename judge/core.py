@@ -38,12 +38,17 @@ class RunResult:
     cases: list[CaseResult] = field(default_factory=list)
 
 
+TRACK_DIRS = ("basic", "oop")
+
+
 def read_problem(pdir: Path) -> dict:
     return json.loads((pdir / "problem.json").read_text(encoding="utf-8"))
 
 
 def problem_dirs(root: Path) -> list[Path]:
-    return sorted(p for p in (root / "problems").iterdir() if p.is_dir() and (p / "problem.json").is_file())
+    """problems/basic/（Java 程式設計）與 problems/oop/（Java 物件導向）底下的所有題目資料夾。"""
+    return sorted((p for t in TRACK_DIRS if (Path(root) / "problems" / t).is_dir()
+                   for p in (Path(root) / "problems" / t).iterdir() if (p / "problem.json").is_file()), key=lambda p: p.name)
 
 
 def run_tests(solution: Path, tests: list[tuple[str, Path]]) -> RunResult:
