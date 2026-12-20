@@ -55,13 +55,24 @@ public final class Check {
         System.setIn(new java.io.ByteArrayInputStream(stdin.getBytes(java.nio.charset.StandardCharsets.UTF_8)));
         try { return out(body); } finally { System.setIn(old); }
     }
-    /** 只比對輸出的最後幾行（行數＝預期輸出的行數），前面想印提示文字都可以。 */
+    /** 只比對輸出的最後幾行（行數＝預期輸出的行數）；每一行前面都可以多出提示文字（System.out.print 的提示會黏在輸出前面）。 */
     public static void tail(String expected, String actual) {
         String[] e = norm(expected).split("\n", -1), a = norm(actual).split("\n", -1);
         if (a.length < e.length) throw new Fail("輸出不對", norm(expected), norm(actual));
-        StringBuilder sb = new StringBuilder();
-        for (int i = a.length - e.length; i < a.length; i++) sb.append(a[i]).append('\n');
-        if (!norm(expected).equals(norm(sb.toString()))) throw new Fail("輸出不對", norm(expected), norm(actual));
+        for (int i = 0; i < e.length; i++) {
+            if (!endsWith(a[a.length - e.length + i], e[i])) throw new Fail("輸出不對", norm(expected), norm(actual));
+        }
+    }
+    /** line 以 exp 結尾（前面可以有提示文字）。數字開頭的預期不能緊貼著別的數字：20 不能被 120 滿足。 */
+    static boolean endsWith(String line, String exp) {
+        if (!line.endsWith(exp)) return false;
+        if (!exp.isEmpty() && (Character.isDigit(exp.charAt(0)) || exp.charAt(0) == '-')) {
+            String pre = line.substring(0, line.length() - exp.length());
+            if (pre.isEmpty()) return true;
+            char c = pre.charAt(pre.length() - 1);
+            return !(Character.isLetterOrDigit(c) || c == '.' || c == '-');
+        }
+        return true;
     }
     /** 先把輸出裡的提示文字（noise）拿掉、丟掉空行，再逐行比對。 */
     public static void ordered(String expected, String actual, String... noise) {
