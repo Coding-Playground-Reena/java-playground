@@ -55,3 +55,16 @@ python -m judge.status <題目id>      # 只跑這一題；不給參數就跑你
 | 格式本身是考點的題目 | **逐字完全一致**，連提示、標點、空格、換行都會比對 |
 
 > 數字要和前面的文字隔開：預期 `42`，輸出 `答案：42` 可以，`答案42` 不行。
+
+## Git 成就
+
+做題目的同時順便練 git，Portal 的「練習」分頁有一面**成就牆**（Python 與 Java 共用同一面牆，在哪個 repo 拿到都算）。這裡的評分 PR 會**自動偵測**下面三個，不用另外提交：
+
+| 成就 | 怎麼拿到 |
+|---|---|
+| 第一次 push | 在自己的 branch（不是 `main`）commit，並對老師的 repo 開評分 PR |
+| 自己 fork 裡的 PR 流程 | 在你自己的 fork 走 `feat → dev → main`，每一步都開 PR 並 merge（不是對老師的 repo 開的那個） |
+| Revert | 用 `git revert <雜湊>` 撤銷一個 commit（保留預設的 `This reverts commit …` 訊息），再推上去評分 |
+
+「解決衝突」和選修挑戰（Cherry-pick、Squash）的關卡在 [python-playground 的 quests](https://github.com/Coding-Playground-Reena/python-playground/tree/main/quests)，用那個 repo 做；做完一樣會點亮同一面成就牆。
+
