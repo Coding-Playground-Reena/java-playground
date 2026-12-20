@@ -1,0 +1,721 @@
+{
+ "schema": 1,
+ "tracks": {
+  "programming-java": {
+   "title": "Java 程式設計",
+   "repo": "Coding-Playground-Reena/java-playground",
+   "dir": "problems/basic",
+   "chapters": [
+    {
+     "id": "java-vars",
+     "title": "變數、輸入與運算",
+     "problems": [
+      {
+       "id": "p-jpr-coffee-order",
+       "title": "咖啡訂單（輸入）",
+       "topic": "Scanner、變數",
+       "practice": "Practice 3"
+      },
+      {
+       "id": "p-jpr-type-conversion",
+       "title": "型別轉換",
+       "topic": "Integer.parseInt、Double.parseDouble、Boolean.parseBoolean",
+       "practice": "Practice 4"
+      },
+      {
+       "id": "p-jpr-price-summary",
+       "title": "商品總價與平均",
+       "topic": "運算、String.format",
+       "practice": "Practice 5"
+      },
+      {
+       "id": "p-jpr-odd-even",
+       "title": "奇數還是偶數",
+       "topic": "運算、布林值",
+       "practice": "Practice 6"
+      },
+      {
+       "id": "p-jpr-equal-ints",
+       "title": "兩個整數是否相等",
+       "topic": "字串轉整數、比較",
+       "practice": "Practice 7"
+      },
+      {
+       "id": "p-jpr-increasing",
+       "title": "a < b < c 是否成立",
+       "topic": "邏輯運算子",
+       "practice": "Practice 8"
+      },
+      {
+       "id": "p-jpr-shipping-fee",
+       "title": "物流運費估算",
+       "topic": "Math.sqrt、Math.max、運算",
+       "practice": "Practice 63"
+      }
+     ]
+    },
+    {
+     "id": "java-cond",
+     "title": "條件判斷",
+     "problems": [
+      {
+       "id": "p-jpr-right-triangle",
+       "title": "直角三角形判斷",
+       "topic": "條件判斷、運算",
+       "practice": "Practice 9"
+      },
+      {
+       "id": "p-jpr-grade",
+       "title": "成績等級",
+       "topic": "if / else if",
+       "practice": "Practice 10"
+      },
+      {
+       "id": "p-jpr-income-tax",
+       "title": "所得稅計算",
+       "topic": "if / else if、運算",
+       "practice": "Practice 11"
+      },
+      {
+       "id": "p-jpr-hello-word",
+       "title": "字串比對：hello",
+       "topic": "String.equals",
+       "practice": "Practice 12"
+      },
+      {
+       "id": "p-jpr-login",
+       "title": "登入驗證",
+       "topic": "String.equals、巢狀條件",
+       "practice": "Practice 13"
+      },
+      {
+       "id": "p-jpr-vending-machine",
+       "title": "智慧販賣機",
+       "topic": "if / else if、運算",
+       "practice": "Practice 14"
+      },
+      {
+       "id": "p-jpr-drink-menu",
+       "title": "飲料點餐（switch）",
+       "topic": "switch",
+       "practice": "Practice 15"
+      },
+      {
+       "id": "p-jpr-mobile-discount",
+       "title": "行動支付折扣",
+       "topic": "條件判斷、運算",
+       "practice": "Practice 16"
+      },
+      {
+       "id": "p-jpr-positive-ternary",
+       "title": "正整數判斷（條件運算子）",
+       "topic": "條件運算子",
+       "practice": "Practice 17"
+      },
+      {
+       "id": "p-jpr-ticket-price",
+       "title": "遊樂園票價",
+       "topic": "條件判斷、布林值",
+       "practice": "Practice 18"
+      }
+     ]
+    },
+    {
+     "id": "java-loops",
+     "title": "迴圈",
+     "problems": [
+      {
+       "id": "p-jpr-triangle-digits",
+       "title": "數字三角形（遞增）",
+       "topic": "while 迴圈",
+       "practice": "Practice 19"
+      },
+      {
+       "id": "p-jpr-triangle-stars",
+       "title": "星星三角形",
+       "topic": "巢狀迴圈",
+       "practice": "Practice 20"
+      },
+      {
+       "id": "p-jpr-triangle-countdown",
+       "title": "數字三角形（遞減）",
+       "topic": "while 迴圈",
+       "practice": "Practice 21"
+      },
+      {
+       "id": "p-jpr-sum-of-squares",
+       "title": "a 到 b 的平方和",
+       "topic": "for 迴圈",
+       "practice": "Practice 22"
+      },
+      {
+       "id": "p-jpr-reverse-number",
+       "title": "反轉數字",
+       "topic": "for 迴圈、字串",
+       "practice": "Practice 23"
+      },
+      {
+       "id": "p-jpr-digit-sum",
+       "title": "位數總和",
+       "topic": "迴圈、運算",
+       "practice": "Practice 24"
+      },
+      {
+       "id": "p-jpr-multiplication-table",
+       "title": "九九乘法表",
+       "topic": "巢狀 for 迴圈",
+       "practice": "Practice 26"
+      },
+      {
+       "id": "p-jpr-first-multiple-of-7",
+       "title": "找第一個 7 的倍數",
+       "topic": "while、break",
+       "practice": "Practice 27"
+      },
+      {
+       "id": "p-jpr-multiple-of-3-and-5",
+       "title": "找第一個 3 和 5 的公倍數",
+       "topic": "while",
+       "practice": "Practice 28"
+      },
+      {
+       "id": "p-jpr-next-prime",
+       "title": "找下一個質數",
+       "topic": "while、巢狀迴圈",
+       "practice": "Practice 28"
+      },
+      {
+       "id": "p-jpr-password-3-tries",
+       "title": "密碼輸入（三次機會）",
+       "topic": "while、break",
+       "practice": "Practice 29"
+      },
+      {
+       "id": "p-jpr-sum-skip-negative",
+       "title": "累加（跳過負數）",
+       "topic": "while、continue",
+       "practice": "Practice 30"
+      },
+      {
+       "id": "p-jpr-even-sum-10",
+       "title": "十次輸入的偶數總和",
+       "topic": "for、continue",
+       "practice": "Practice 31"
+      },
+      {
+       "id": "p-jpr-average-score",
+       "title": "平均分數",
+       "topic": "while、continue、break",
+       "practice": "Practice 32"
+      },
+      {
+       "id": "p-jpr-password-5-tries",
+       "title": "密碼輸入（五次，遞增等待）",
+       "topic": "for、break",
+       "practice": "Practice 33"
+      },
+      {
+       "id": "p-jpr-coin-insert",
+       "title": "投幣到 20 元",
+       "topic": "while、continue",
+       "practice": "Practice 34"
+      },
+      {
+       "id": "p-jpr-atm",
+       "title": "提款機系統",
+       "topic": "巢狀迴圈、狀態",
+       "practice": "Practice 35"
+      }
+     ]
+    },
+    {
+     "id": "java-strings",
+     "title": "字串",
+     "problems": [
+      {
+       "id": "p-jpr-string-slicing",
+       "title": "字串取字與切片",
+       "topic": "charAt、substring、字串反轉",
+       "practice": "Practice 37"
+      },
+      {
+       "id": "p-jpr-full-name",
+       "title": "全名處理",
+       "topic": "split、length、toUpperCase",
+       "practice": "Practice 38"
+      },
+      {
+       "id": "p-jpr-identity-code",
+       "title": "身份碼解析",
+       "topic": "substring、字串格式",
+       "practice": "Practice 39"
+      },
+      {
+       "id": "p-jpr-password-setup",
+       "title": "帳號與密碼設定",
+       "topic": "startsWith、substring、字串處理",
+       "practice": "Practice 40"
+      }
+     ]
+    },
+    {
+     "id": "java-arrays",
+     "title": "陣列與 ArrayList",
+     "problems": [
+      {
+       "id": "p-jpr-array-input",
+       "title": "輸入並印出陣列",
+       "topic": "陣列、迴圈輸入、Arrays.toString",
+       "practice": "Practice 42"
+      },
+      {
+       "id": "p-jpr-array-sum-max",
+       "title": "分數總和與最大值",
+       "topic": "陣列、迴圈",
+       "practice": "Practice 43"
+      },
+      {
+       "id": "p-jpr-array-range-count",
+       "title": "陣列元素計數",
+       "topic": "陣列、迴圈、條件",
+       "practice": "Practice 44"
+      },
+      {
+       "id": "p-jpr-odd-even-array",
+       "title": "陣列中的奇偶數",
+       "topic": "陣列、迴圈、條件",
+       "practice": "Practice 45"
+      },
+      {
+       "id": "p-jpr-cinema-tickets",
+       "title": "電影院購票統計",
+       "topic": "陣列、迴圈",
+       "practice": "Practice 46"
+      },
+      {
+       "id": "p-jpr-cinema-price",
+       "title": "電影院票價（含驗證）",
+       "topic": "陣列、迴圈、輸入驗證",
+       "practice": "Practice 47"
+      },
+      {
+       "id": "p-jpr-register-validate",
+       "title": "註冊資料驗證",
+       "topic": "split、trim、contains",
+       "practice": "Practice 48"
+      },
+      {
+       "id": "p-jpr-item-list",
+       "title": "商品清單清理",
+       "topic": "split、trim、陣列",
+       "practice": "Practice 49"
+      },
+      {
+       "id": "p-jpr-freezer-min",
+       "title": "冷凍庫每層最低溫度",
+       "topic": "二維陣列",
+       "practice": "Practice 50"
+      },
+      {
+       "id": "p-jpr-department-sales",
+       "title": "各部門銷售額",
+       "topic": "二維陣列",
+       "practice": "Practice 50-1"
+      },
+      {
+       "id": "p-jpr-class-averages",
+       "title": "班級平均與全校最高低分",
+       "topic": "不規則二維陣列",
+       "practice": "Practice 50-2"
+      },
+      {
+       "id": "p-jpr-hotel-rooms",
+       "title": "旅館入住率（三維陣列）",
+       "topic": "三維陣列",
+       "practice": "Practice 50-3"
+      },
+      {
+       "id": "p-jpr-score-groups",
+       "title": "兩組成績比較",
+       "topic": "ArrayList、equals",
+       "practice": "Practice 51"
+      },
+      {
+       "id": "p-jpr-order-list",
+       "title": "早午餐訂單清單",
+       "topic": "ArrayList 的 add / remove",
+       "practice": "Practice 52"
+      },
+      {
+       "id": "p-jpr-score-list-stats",
+       "title": "成績清單統計",
+       "topic": "split、ArrayList、迴圈",
+       "practice": "Practice 54"
+      },
+      {
+       "id": "p-jpr-shopping-cart",
+       "title": "購物車（加入或移除）",
+       "topic": "ArrayList、contains、remove",
+       "practice": "Practice 55"
+      },
+      {
+       "id": "p-jpr-sort-products",
+       "title": "商品名稱排序",
+       "topic": "Collections.sort、比較器",
+       "practice": "Practice 56"
+      },
+      {
+       "id": "p-jpr-lunch-orders",
+       "title": "午餐訂餐統計（null）",
+       "topic": "ArrayList<Boolean>、null",
+       "practice": "Practice 57"
+      },
+      {
+       "id": "p-jpr-array-to-list",
+       "title": "陣列轉 ArrayList 並排序",
+       "topic": "陣列、ArrayList、Collections.sort",
+       "practice": "Practice 58"
+      },
+      {
+       "id": "p-jpr-branch-satisfaction",
+       "title": "分店滿意度（二維陣列轉 ArrayList）",
+       "topic": "二維陣列、ArrayList<int[]>",
+       "practice": "Practice 59"
+      }
+     ]
+    },
+    {
+     "id": "java-collections",
+     "title": "Map 與集合操作",
+     "problems": [
+      {
+       "id": "p-jpr-order-count",
+       "title": "點餐次數統計",
+       "topic": "LinkedHashMap、split",
+       "practice": "Practice 64"
+      },
+      {
+       "id": "p-jpr-homework-records",
+       "title": "作業登記系統",
+       "topic": "HashMap、選單、迴圈",
+       "practice": "Practice 65"
+      },
+      {
+       "id": "p-jpr-map-iterate",
+       "title": "走訪 Map",
+       "topic": "LinkedHashMap、entrySet",
+       "practice": "Practice 67"
+      },
+      {
+       "id": "p-jpr-player-scores",
+       "title": "玩家分數管理",
+       "topic": "LinkedHashMap、選單",
+       "practice": "Practice 68"
+      },
+      {
+       "id": "p-jpr-course-system",
+       "title": "學生選課系統",
+       "topic": "ArrayList、LinkedHashMap、選單",
+       "practice": "Practice 70"
+      },
+      {
+       "id": "p-jpr-unique-list",
+       "title": "去除重複並保留順序",
+       "topic": "方法、List",
+       "practice": "Practice 71"
+      },
+      {
+       "id": "p-jpr-iterator-remove",
+       "title": "Iterator 刪除與平均",
+       "topic": "Iterator",
+       "practice": "Practice 72"
+      }
+     ]
+    },
+    {
+     "id": "java-methods",
+     "title": "方法",
+     "problems": [
+      {
+       "id": "p-jpr-say-hello",
+       "title": "打招呼方法",
+       "topic": "方法、參數",
+       "practice": "Practice 73"
+      },
+      {
+       "id": "p-jpr-star-method",
+       "title": "印出一排星星",
+       "topic": "方法、迴圈",
+       "practice": "Practice 74"
+      },
+      {
+       "id": "p-jpr-add-task",
+       "title": "待辦清單：新增任務",
+       "topic": "方法、參考傳遞",
+       "practice": "Practice 75"
+      },
+      {
+       "id": "p-jpr-default-settings",
+       "title": "預設設定檔",
+       "topic": "方法回傳 HashMap",
+       "practice": "Practice 77"
+      },
+      {
+       "id": "p-jpr-calculate-total",
+       "title": "購物車結帳（折扣）",
+       "topic": "方法、ArrayList、條件",
+       "practice": "Practice 78"
+      },
+      {
+       "id": "p-jpr-checkout",
+       "title": "書店結帳（逐步精煉）",
+       "topic": "方法拆解",
+       "practice": "Practice 79"
+      }
+     ]
+    },
+    {
+     "id": "java-exceptions",
+     "title": "例外處理",
+     "problems": [
+      {
+       "id": "p-jpr-safe-division",
+       "title": "簡易計算機（錯誤處理）",
+       "topic": "try-catch",
+       "practice": "Practice 80"
+      },
+      {
+       "id": "p-jpr-bank-transfer",
+       "title": "銀行轉帳（主動拋出例外）",
+       "topic": "throw、try-catch",
+       "practice": "Practice 81"
+      },
+      {
+       "id": "p-jpr-check-age",
+       "title": "會員年齡驗證（throws）",
+       "topic": "throw、throws、例外傳遞",
+       "practice": "Practice 82"
+      }
+     ]
+    },
+    {
+     "id": "java-files",
+     "title": "檔案讀寫",
+     "problems": [
+      {
+       "id": "p-jpr-message-file",
+       "title": "留言檔",
+       "topic": "檔案寫入與讀取",
+       "practice": "Practice 84"
+      },
+      {
+       "id": "p-jpr-diary-file",
+       "title": "日記系統",
+       "topic": "檔案寫入、追加、插入",
+       "practice": "Practice 85"
+      }
+     ]
+    },
+    {
+     "id": "java-assignments",
+     "title": "綜合作業",
+     "problems": [
+      {
+       "id": "p-jasg-crystal-ball",
+       "title": "魔法水晶球",
+       "topic": "輸入輸出、變數",
+       "practice": "Assignment 01"
+      },
+      {
+       "id": "p-jasg-trip-speed-basic",
+       "title": "行程速度（基本）",
+       "topic": "輸入輸出、運算",
+       "practice": "Assignment 02（無比較版）"
+      },
+      {
+       "id": "p-jasg-trip-speed",
+       "title": "行程速度與速限",
+       "topic": "輸入輸出、運算、比較",
+       "practice": "Assignment 02"
+      },
+      {
+       "id": "p-jasg-login",
+       "title": "登入系統",
+       "topic": "條件判斷",
+       "practice": "Assignment 03"
+      },
+      {
+       "id": "p-jasg-contest-register",
+       "title": "比賽報名",
+       "topic": "條件判斷",
+       "practice": "Assignment 04"
+      },
+      {
+       "id": "p-jasg-access-code",
+       "title": "安全機關門",
+       "topic": "迴圈、條件判斷",
+       "practice": "Assignment 05"
+      },
+      {
+       "id": "p-jasg-invoice",
+       "title": "發票兌獎計算機",
+       "topic": "字串、條件判斷、迴圈",
+       "practice": "Assignment 06"
+      },
+      {
+       "id": "p-jasg-invoice-array",
+       "title": "發票兌獎計算機（先存進陣列）",
+       "topic": "字串、陣列、迴圈",
+       "practice": "Assignment 06（follow-up）"
+      },
+      {
+       "id": "p-jasg-word-chain",
+       "title": "接龍問題",
+       "topic": "字串、陣列、迴圈",
+       "practice": "Assignment 07"
+      },
+      {
+       "id": "p-jasg-word-chain-list",
+       "title": "接龍問題（ArrayList）",
+       "topic": "字串、ArrayList、迴圈",
+       "practice": "Assignment 07（follow-up）"
+      },
+      {
+       "id": "p-jasg-brothers",
+       "title": "後退還是左轉",
+       "topic": "迴圈、字串、陣列、ArrayList",
+       "practice": "Assignment 08"
+      },
+      {
+       "id": "p-jasg-burger-poll",
+       "title": "漢堡店問卷調查",
+       "topic": "字串、ArrayList、Map、排序",
+       "practice": "Assignment 09"
+      },
+      {
+       "id": "p-jasg-burger-poll-func",
+       "title": "漢堡店問卷調查（函數版）",
+       "topic": "函數、ArrayList、Map、排序",
+       "practice": "Assignment 09（follow-up）"
+      }
+     ]
+    }
+   ]
+  },
+  "oop-java": {
+   "title": "Java 物件導向",
+   "repo": "Coding-Playground-Reena/java-playground",
+   "dir": "problems/oop",
+   "chapters": [
+    {
+     "id": "classes",
+     "title": "類別與物件",
+     "problems": [
+      {
+       "id": "p-oop-book-info",
+       "title": "書籍資訊",
+       "topic": "類別、建構元",
+       "practice": "Practice 104"
+      },
+      {
+       "id": "p-oop-cart-order",
+       "title": "線上書店購物車",
+       "topic": "類別、建構元、物件合作",
+       "practice": "Assignment 01"
+      },
+      {
+       "id": "p-oop-temperature",
+       "title": "溫度轉換器",
+       "topic": "類別、方法、狀態",
+       "practice": "Practice 103"
+      }
+     ]
+    },
+    {
+     "id": "encapsulation",
+     "title": "封裝、建構元與多載",
+     "problems": [
+      {
+       "id": "p-oop-booking",
+       "title": "旅館訂房與折扣",
+       "topic": "封裝、多個建構元、多載",
+       "practice": "Assignment 02"
+      }
+     ]
+    },
+    {
+     "id": "static",
+     "title": "static 與多個類別合作",
+     "problems": [
+      {
+       "id": "p-oop-library",
+       "title": "圖書館系統",
+       "topic": "static、多載、物件合作",
+       "practice": "Assignment 03"
+      },
+      {
+       "id": "p-oop-password-checker",
+       "title": "密碼檢查工具",
+       "topic": "static 方法",
+       "practice": "Practice 141"
+      }
+     ]
+    },
+    {
+     "id": "collaboration",
+     "title": "內部類別與物件集合",
+     "problems": [
+      {
+       "id": "p-oop-course-enroll",
+       "title": "大學課程管理",
+       "topic": "內部類別、封裝",
+       "practice": "Assignment 04"
+      },
+      {
+       "id": "p-oop-class-directory",
+       "title": "班級通訊錄",
+       "topic": "物件集合、搜尋",
+       "practice": "Practice 117"
+      }
+     ]
+    },
+    {
+     "id": "inheritance",
+     "title": "繼承與覆寫",
+     "problems": [
+      {
+       "id": "p-oop-orders",
+       "title": "線上外送訂餐",
+       "topic": "繼承、super、覆寫、多載",
+       "practice": "Assignment 05"
+      }
+     ]
+    },
+    {
+     "id": "polymorphism",
+     "title": "抽象類別與多型",
+     "problems": [
+      {
+       "id": "p-oop-shapes",
+       "title": "圖形面積（抽象類別）",
+       "topic": "抽象類別、多型",
+       "practice": "Assignment 06 概念"
+      },
+      {
+       "id": "p-oop-maple-team",
+       "title": "組隊拳擊機排行",
+       "topic": "繼承、多型、排序",
+       "practice": "Assignment 06"
+      },
+      {
+       "id": "p-oop-pancake",
+       "title": "鐵皮屋鬆餅",
+       "topic": "抽象類別、多型、排序規則",
+       "practice": "Assignment 07"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

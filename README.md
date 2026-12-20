@@ -4,7 +4,7 @@
 
 ## 怎麼開始
 
-1. 在 Portal「設定」申請 Playground 並填上你的 GitHub 帳號，等老師核准。
+1. 在 Portal「設定」申請 Playground 並填上你的 GitHub 帳號，等老師核准（核准前評分結果不會記錄，PR 上會出現一則說明留言）。
 2. 按右上角 **Fork**，把 fork 複製到你的電腦：`git clone <你的 fork 網址>`
 3. 到 fork 的 **Actions** 分頁，按一次 *I understand my workflows, go ahead and enable them*。
 4. 開新的 branch：`git switch -c feat/q-<題目名>`，例如 `feat/q-book-info`。
