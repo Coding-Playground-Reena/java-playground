@@ -9,6 +9,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import shutil
@@ -85,17 +86,45 @@ def grade_problem(upstream: Path, folder: str, pid: str, student_solution: Path,
             "rules": {"passed": 0, "total": 0}, "fails": fails, "reveal": reveal}
 
 
-def run(upstream: Path, student: Path, hidden_dir: Path, changed: list[str]) -> dict:
-    known = {read_problem(p)["id"]: p.parent.name for p in problem_dirs(upstream)}      # 題目 id → 所在資料夾（basic｜oop）
-    ids, rejected = classify(changed, known)
-    problems = []
+JUDGE_FILES = ("core.py", "grade.py", "Check.java", "Runner.java")
+
+
+def solution_key(solution: Path, hidden_file: Path | None, tests_dir: Path | None = None) -> str:
+    """這份答案「在目前的測試下」的指紋：答案本身＋隱藏測試＋公開測試＋評分程式。都沒變，評分結果就一定一樣，可以不重跑；
+    老師改了測試或評分程式，指紋就變，下次提交會自動重評。"""
+    h = hashlib.sha256()
+    h.update(solution.read_bytes())
+    h.update(b"\0")
+    h.update(hidden_file.read_bytes() if hidden_file and hidden_file.is_file() else b"")
+    h.update(b"\0")
+    for name in JUDGE_FILES:
+        f = Path(__file__).with_name(name)
+        h.update(f.read_bytes() if f.is_file() else b"")
+        h.update(b"\0")
+    if tests_dir and tests_dir.is_dir():
+        for f in sorted(p for p in tests_dir.rglob("*") if p.is_file() and "__pycache__" not in p.parts):
+            h.update(f.relative_to(tests_dir).as_posix().encode() + b"\0" + f.read_bytes() + b"\0")
+    return h.hexdigest()
+
+
+def run(upstream: Path, student: Path, hidden_dir: Path, changed: list[str], known: dict | None = None) -> dict:
+    folders = {read_problem(p)["id"]: p.parent.name for p in problem_dirs(upstream)}      # 題目 id → 所在資料夾（basic｜oop）
+    ids, rejected = classify(changed, folders)
+    problems, skipped = [], []
     for pid in ids:
-        sol, why = read_student_solution(student, known[pid], pid)
+        sol, why = read_student_solution(student, folders[pid], pid)
         if sol is None:
             problems.append(_empty(pid, pid, "invalid", why))
             continue
-        problems.append(grade_problem(upstream, known[pid], pid, sol, hidden_dir / pid / "HiddenTests.java"))
-    return {"schema": 1, "problems": problems, "rejected_paths": rejected[:20]}
+        hidden_file = hidden_dir / pid / "HiddenTests.java"
+        key = solution_key(sol, hidden_file, upstream / "problems" / folders[pid] / pid / "tests")
+        if known and known.get(pid) == key:               # 跟上次評分時完全一樣（答案、隱藏測試、公開測試、評分程式都沒變）→ 不重評、不回報
+            skipped.append(pid)
+            continue
+        row = grade_problem(upstream, folders[pid], pid, sol, hidden_file)
+        row["solution_key"] = key
+        problems.append(row)
+    return {"schema": 1, "problems": problems, "rejected_paths": rejected[:20], "skipped": skipped}
 
 
 def log_summary(result: dict) -> None:
@@ -107,7 +136,9 @@ def log_summary(result: dict) -> None:
         print(f"{p['id']}: {p['status']}　公開 {pub['passed']}/{pub['total']}　隱藏 {hid['passed']}/{hid['total']}{extra}{note}")
     if result["rejected_paths"]:
         print(f"（另有 {len(result['rejected_paths'])} 個檔案不在評分範圍內，已忽略）")
-    if not result["problems"]:
+    if result.get("skipped"):
+        print(f"（{len(result['skipped'])} 題跟上次評分時完全一樣，沒有重新評分：{', '.join(result['skipped'][:30])}）")
+    if not result["problems"] and not result.get("skipped"):
         print("這個 PR 沒有改到任何題目的 Solution.java，沒有可評分的內容。")
 
 
@@ -118,8 +149,16 @@ def main(argv=None) -> int:
     ap.add_argument("--hidden", required=True, type=Path)
     ap.add_argument("--changed", required=True, type=Path)
     ap.add_argument("--out", required=True, type=Path)
+    ap.add_argument("--known", type=Path, default=None, help="題號→上次評分指紋的 JSON；沒有、壞掉＝全部都評")
     a = ap.parse_args(argv)
-    result = run(a.upstream, a.student, a.hidden, a.changed.read_text(encoding="utf-8").splitlines())
+    known = None
+    if a.known and a.known.is_file():
+        try:
+            k = json.loads(a.known.read_text(encoding="utf-8"))
+            known = {str(i): v for i, v in k.items() if isinstance(v, str)} if isinstance(k, dict) else None
+        except (ValueError, OSError):
+            known = None
+    result = run(a.upstream, a.student, a.hidden, a.changed.read_text(encoding="utf-8").splitlines(), known)
     a.out.write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
     log_summary(result)
     return 0
